@@ -1,0 +1,56 @@
+# === Gradle & Build ===
+.gradle/
+gradle-wrapper.jar
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# === Kotlin / IntelliJ / Android Studio ===
+*.iml
+*.iws
+*.ipr
+.idea/
+.kotlin/
+out/
+captures/
+
+# === Local Properties ===
+local.properties
+
+# === Xcode / iOS ===
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+xcuserdata/
+.externalNativeBuild/
+.cxx/
+
+# === STS / Spring Tool Suite ===
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# === NetBeans ===
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# === VS Code ===
+.vscode/
+
+# === macOS ===
+.DS_Store
